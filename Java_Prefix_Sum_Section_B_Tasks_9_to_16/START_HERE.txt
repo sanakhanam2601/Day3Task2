@@ -1,0 +1,16 @@
+JAVA – SECTION B: INTERMEDIATE PREFIX/SUFFIX PROBLEMS (TASKS 9–16)
+
+Eight separate beginner-friendly Java programs are included.
+Each task folder contains Main.java and README.txt with sample output and explanation.
+
+How to run:
+1. Extract this ZIP.
+2. Open one task folder in VS Code.
+3. Run Main.java.
+4. Run tasks separately because each uses the class name Main.
+
+Notes:
+- Array indexes start from 0.
+- In equilibrium/pivot and left/right sum tasks, the current element is excluded from both sides.
+- Task 16 checks only splits that create two non-empty continuous parts.
+- Change the sample arrays in Main.java to practise with your own inputs.
